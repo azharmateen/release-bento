@@ -1,5 +1,8 @@
 # release-bento
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 Turn git release tags into stunning bento-box graphics for social media.
 
 Analyze commits between tags, categorize them (features, fixes, breaking changes), and render a beautiful SVG bento card showing everything at a glance.
